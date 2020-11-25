@@ -3,17 +3,19 @@
 - Responsible for channel
 - Responsible to clear reinforcement 
 - Responsible to drop Rally Point (need r4)
+- Full focus on the attack
 
 ### Team B
 - Offense (must attack same structure)
 - Responsible missile every TUESDAY and SUNDAY war
-- Responsible to destroy many buildings as much as possible
+- Responsible to destroy buildings when attacking AC
+- Must help defense team when needed
 
 ### Team C
 - Offense (must attack same structure)
 - Responsible missile every THURSDAY and SUNDAY war
 - Decoy, creating more path when attacking AC
-- Secretly make path to AC2 when needed
+- Secretly make path to AC2 when needed (One base at a time) 
 
 ### Team D
 - Defense 
